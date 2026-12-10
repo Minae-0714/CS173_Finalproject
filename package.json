@@ -1,0 +1,31 @@
+{
+  "name": "merkle-voting-dapp",
+  "version": "1.0.0",
+  "description": "A Merkle-Whitelisted Voting DApp for a Simulated Election",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "voters:local": "node scripts/make-voters.js local 15",
+    "voters:testnet": "node scripts/make-voters.js testnet 15",
+    "merkle": "node scripts/build-merkle.js",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "simulate": "hardhat run scripts/simulate.js --network localhost",
+    "verify:local": "hardhat run scripts/verify.js --network localhost",
+    "verify:sepolia": "hardhat run scripts/verify.js --network sepolia"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/merkle-tree": "^1.0.8",
+    "dotenv": "^18.0.10"
+  },
+  "private": true
+}
