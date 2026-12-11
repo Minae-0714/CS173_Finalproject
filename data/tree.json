@@ -1,0 +1,129 @@
+{
+  "format": "standard-v1",
+  "leafEncoding": [
+    "address"
+  ],
+  "tree": [
+    "0x25cdc9204fd861fe80794d67a80e8c8592038283642f4dcb5cf3ed18ffc8e876",
+    "0xc1ad6cb613e6944719b2af6afdfcefdb2279cb13c6004f72a28e0cdaf941fd0d",
+    "0xe05518311af317669cf108b9acaf0d130a6aa3b6a5bafd8f1b443720e323bde7",
+    "0x47ee10481ccbe2e6df16d4f7e8057cb3a60af84f4972f3079d9674a098602195",
+    "0x532fc6fbb6a85dfabbb58b7d68096536c9eda13c4f6a28e0092ab83d96a6659a",
+    "0x45dffee5d0708300ac8d946e3e2d59671da90edac224ddbd7624764f1e97ceef",
+    "0x42e9a6b7f6308ababa8404159987d0cb40811e31207b7dc84f6bca995ef66e4b",
+    "0xa115ca1615daac10a9812592ca303eba1be8b6a2b79294e718489c386c024cdf",
+    "0xdd9d07a0605ceb1bbb87086d3e084dc30ce41be658f5dfcd07f65de87b478365",
+    "0x436548ed450df140619bf9af260cdb722597436d2579edc5c60b0bc6df5198c1",
+    "0x1edef1b4e26021b5ff6a8ec79e7dd7f4741e1709aee49c2b8d1895611bb5cb4c",
+    "0xa2ee1bedb5a9af223fbb6e596f0d4865e9c13b46e0a937112ecf523eb9dd6d6d",
+    "0x39ec6d6d1ded9e973bfa434083d6327c05de42c735de937daf25595c48b54eb9",
+    "0x63d7d7172df99ff346fdfbd33c5b5606d6e4c283508b3c21c02ce51464328b7a",
+    "0xf1b365a92d81563b3458046f18ed62ee1ce7ddc391bd10e7f934ce4c1c3045a7",
+    "0xcef4c45b9dbda7e519b2d03b503989d9406ae1f37d0922f0c5955227cbcd144b",
+    "0xc8ede74d19ec2ba748daf1cc8d460cccb01b340d919c21123979b4563a872a33",
+    "0xba766376ab85241fa5c7ade926fc68c21a11decff960b2a722e5478cca4afcb1",
+    "0x9b0bc27a9e8f6a8a4b2e92b71ac31b44ef9bd5a54f150ed7b7c2668c6b9be039",
+    "0x895fcfca45b761f42d85849ce9d8b111905c7417e64dcc0738a7abbae89ad17e",
+    "0x774674c5232fabb652e07c33937a15c788433bbd5a1a88d714f49078fd36c409",
+    "0x72d9969f264dd445963601c85c3d3c3ef2069e2d32a5da0e6b429b5e14ec2c68",
+    "0x661b17b9aeb03594a9d47572daf0d7a7f084d2e04a4e1deca590f5483b695b96",
+    "0x3f36f095d892c906fce0990d9e0f94e2d20f2b99b31c02eb3f1ecf1cb99f8bd8",
+    "0x32235e7434a20509b8e17860e4d7b9b0a551e3696a7eac2153aad4e6c348bc46",
+    "0x290d5325fb1f8d98f2ce34d5e9dc7478f7cc7265971c82db221d5448f5e1d553",
+    "0x208697df1b2d4c083944c10909fe1ed6e99c1eaccff33ba129464b28f8245f01",
+    "0x16e7d221c00be638a525e70c82ede7864519b7620258aecf6cf52b4eaee5a6cf",
+    "0x05b53def83525a8ae93797ba8beed436e5dd7e786240228149e79a112ddccabe"
+  ],
+  "values": [
+    {
+      "value": [
+        "0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+      ],
+      "treeIndex": 26
+    },
+    {
+      "value": [
+        "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+      ],
+      "treeIndex": 18
+    },
+    {
+      "value": [
+        "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+      ],
+      "treeIndex": 24
+    },
+    {
+      "value": [
+        "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+      ],
+      "treeIndex": 19
+    },
+    {
+      "value": [
+        "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc"
+      ],
+      "treeIndex": 16
+    },
+    {
+      "value": [
+        "0x976EA74026E726554dB657fA54763abd0C3a0aa9"
+      ],
+      "treeIndex": 14
+    },
+    {
+      "value": [
+        "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955"
+      ],
+      "treeIndex": 20
+    },
+    {
+      "value": [
+        "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f"
+      ],
+      "treeIndex": 22
+    },
+    {
+      "value": [
+        "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720"
+      ],
+      "treeIndex": 25
+    },
+    {
+      "value": [
+        "0xBcd4042DE499D14e55001CcbB24a551F3b954096"
+      ],
+      "treeIndex": 21
+    },
+    {
+      "value": [
+        "0x71bE63f3384f5fb98995898A86B02Fb2426c5788"
+      ],
+      "treeIndex": 15
+    },
+    {
+      "value": [
+        "0xFABB0ac9d68B0B445fB7357272Ff202C5651694a"
+      ],
+      "treeIndex": 28
+    },
+    {
+      "value": [
+        "0x1CBd3b2770909D4e10f157cABC84C7264073C9Ec"
+      ],
+      "treeIndex": 23
+    },
+    {
+      "value": [
+        "0xdF3e18d64BC6A983f673Ab319CCaE4f1a57C7097"
+      ],
+      "treeIndex": 27
+    },
+    {
+      "value": [
+        "0xcd3B766CCDd6AE721141F452C550Ca635964ce71"
+      ],
+      "treeIndex": 17
+    }
+  ]
+}
