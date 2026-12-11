@@ -1,12 +1,13 @@
 
 import { useState } from "react";
 import { JsonRpcProvider, Contract } from "ethers";
+import { ethers } from "ethers";
 
 import abi from "./abi/MerkleVoting.abi.json";
 import deployment from "./deployment.json";
 
-const provider = new JsonRpcProvider(
-  "http://127.0.0.1:8545"
+const provider = new ethers.JsonRpcProvider(
+  "https://ethereum-sepolia-rpc.publicnode.com"
 );
 
 const contract = new Contract(

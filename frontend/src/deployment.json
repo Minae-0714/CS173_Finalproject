@@ -1,17 +1,17 @@
 {
-  "network": "localhost",
-  "chainId": 31337,
-  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
-  "deployBlock": 1,
-  "txHash": "0xb4e3d4abf702463bfdda0699221ca821a2db8d870dd62e28234fc2d49a42a4df",
-  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "network": "sepolia",
+  "chainId": 11155111,
+  "address": "0x6511f2Ca58a1defb8740360420F7E413E4cF252A",
+  "deployBlock": 12313399,
+  "txHash": "0xe3d0bec64dd5b238b73d6122996e66c75b9f5bfaea3db136962d0409facbd521",
+  "deployer": "0xcd208191415097F642Cf57d01466Da9d9e0DeF4F",
   "electionName": "CS173 Mock Election 2026",
   "candidates": [
     "Candidate A",
     "Candidate B",
     "Candidate C"
   ],
-  "merkleRoot": "0x25cdc9204fd861fe80794d67a80e8c8592038283642f4dcb5cf3ed18ffc8e876",
-  "startTime": 1796922632,
-  "endTime": 1796926232
+  "merkleRoot": "0xa8661596ed0ead0e7a6517f7cf73bec8dddc475f791bbc8f7dc838f3e41d18fa",
+  "startTime": 1796963328,
+  "endTime": 1797049728
 }

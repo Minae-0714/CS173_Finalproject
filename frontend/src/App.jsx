@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import VerifyVote from "./VerifyVote";
+import { ethers } from "ethers";
 import {
   JsonRpcProvider,
   BrowserProvider,
@@ -23,9 +24,7 @@ function App() {
   const [txHash, setTxHash] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const provider = new JsonRpcProvider(
-    "http://127.0.0.1:8545"
-  );
+  const provider = new ethers.BrowserProvider(window.ethereum);
 
   const contract = new Contract(
     deployment.address,
@@ -83,8 +82,8 @@ function App() {
 
       const network = await walletProvider.getNetwork();
 
-      if (network.chainId !== 31337n) {
-        throw new Error("Switch to Hardhat Local.");
+      if (network.chainId !== 11155111n) {
+        throw new Error("Switch to Sepolia.");
       }
 
       const signer = await walletProvider.getSigner();
@@ -143,8 +142,8 @@ if (alreadyVoted) {
 
       const network = await walletProvider.getNetwork();
 
-      if (network.chainId !== 31337n) {
-        throw new Error("Switch to Hardhat Local.");
+      if (network.chainId !== 11155111n) {
+        throw new Error("Switch to Sepolia.");
       }
 
       const signer = await walletProvider.getSigner();
@@ -339,7 +338,7 @@ if (alreadyVoted) {
                 </small>
 
                 <h5 className="fw-bold mb-0">
-                  Hardhat Local
+                  Sepolia
                 </h5>
               </div>
 
